@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>My Feedback form</h1>
+
+    <form action="">
+      <ul>
+        <li>
+          <label for="Name">Name</label>
+          <input type="text" id="Name" name="Name" max="12" required />
+        </li>
+        <li>
+          <label for="Email">Email</label>
+          <input type="email" id="Email" name="Email" required />
+        </li>
+        <li>
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required />
+        </li>
+      </ul>
+
+      <ul>
+        <li>
+          <p>Please check all the emotions that apply to you:</p>
+          <ul>
+            <li>
+              <label for="happy"
+                >Happy<input type="checkbox" id="happy" name="checkbox"
+              /></label>
+            </li>
+            <li>
+              <label for="sad"
+                >Sad<input type="checkbox" id="sad" name="checkbox"
+              /></label>
+            </li>
+            <li>
+              <label for="angry"
+                >Angry<input type="checkbox" id="angry" name="checkbox"
+              /></label>
+            </li>
+            <li>
+              <label for="ambivalent"
+                >Ambivalent<input
+                  type="checkbox"
+                  id="ambivalent"
+                  name="checkbox"
+              /></label>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <ul>
+        <li>
+          <p>how satisfied were you with our service?</p>
+          <ul>
+            <li>
+              <label for="very_satisfied"
+                >Very Satisfied<input
+                  type="radio"
+                  id="very_satisfied"
+                  name="satisfaction"
+              /></label>
+            </li>
+            <li>
+              <label for="satisfied">
+                Satisfied<input type="radio" id="satisfied" name="satisfaction"
+              /></label>
+            </li>
+            <li>
+              <label for="Didn't_care"
+                >Didn't Care<input
+                  type="radio"
+                  id="Didn't_care"
+                  name="satisfaction"
+              /></label>
+            </li>
+            <li>
+              <label for="dissatisfied"
+                >Dissatisfied<input
+                  type="radio"
+                  id="dissatisfied"
+                  name="satisfaction"
+              /></label>
+            </li>
+            <li>
+              <label for="very_dissatisfied"
+                >Very Dissatisfied<input
+                  type="radio"
+                  id="very_dissatisfied"
+                  name="satisfaction"
+              /></label>
+            </li>
+          </ul>
+          <ul>
+            <li><p>Further comments:</p>
+            <textarea name="comments" id="comments" cols="30" rows="5"></textarea>
+            </li>
+          </ul>
+        </li>
+      </ul>
+      <ul>
+        <li><label for="file">Bio photo</label>
+        <input type="file" name="file" id="file" accept="images" />
+        </li>
+        <li><label for="city">Location visited</label>
+        <select name="city" id="city">
+          <option value="default">Select a city</option>
+          <option value="aleppo">Aleppo</option>
+          <option value="damascus">Damascus</option>
+          <option value="homs">Homs</option>
+        </select>
+        </li>
+      </ul>
+    <ul>
+      <li><input type="submit" value="Submit" /></li>
+      
+    </ul> 
+    </form>
+  </body>
+</html>
